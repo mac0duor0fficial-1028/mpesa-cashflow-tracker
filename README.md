@@ -32,7 +32,7 @@ python -m src.parse --input data/sample/sample_statements.csv --output data/proc
 
 ## Project Structure
 
-```mermaid
+```text
 mpesa-cashflow-tracker/
 ├── data/
 │   ├── sample/               # Anonymized synthetic CSVs for testing
