@@ -28,9 +28,11 @@ pip install -r requirements.txt
 
 # 4. Run the parser on sample data
 python -m src.parse --input data/sample/sample_statements.csv --output data/processed/cashflow.parquet
+```
 
 ## Project Structure
 
+```mermaid
 mpesa-cashflow-tracker/
 ├── data/
 │   ├── sample/               # Anonymized synthetic CSVs for testing
@@ -46,6 +48,7 @@ mpesa-cashflow-tracker/
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
 
 ## Data Dictonary
 
