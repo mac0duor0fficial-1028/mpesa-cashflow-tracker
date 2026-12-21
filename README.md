@@ -2,10 +2,6 @@
 
 > Automated transaction categorization, anomaly detection, and monthly cashflow analytics pipeline for mobile money statements.
 
-![Python](https://shields.io)
-![DuckDB](https://shields.io)
-![Pandas](https://shields.io)
-![License: MIT](https://shields.io)
 
 ## Business Question
 Which expense categories drive monthly outflows, how do weekend versus weekday spending patterns compare, and are there recurring micro-charges or unusual outflows that impact monthly savings targets?
